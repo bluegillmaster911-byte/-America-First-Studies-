@@ -1,5 +1,6 @@
 import { useState, useMemo, useEffect } from 'react';
 import Fuse from 'fuse.js';
+import { SpeedInsights } from '@vercel/speed-insights/react';
 import QuizTab from './QuizTab';
 import ProgressTab from './ProgressTab';
 import HomeTab from './HomeTab';
@@ -802,6 +803,7 @@ export default function App() {
       {activeTab === 'progress' && (
         <ProgressTab progress={progress} />
       )}
+      <SpeedInsights />
     </div>
   );
 }
